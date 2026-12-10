@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b36">
+  <title>Karlar Altında Yeni Yıl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#anasayfa">❄ <span>KIŞ MASALI</span></a>
+    <nav>
+      <a href="#anasayfa">Ana Sayfa</a>
+      <a href="#dilekler">Dilekler</a>
+      <a href="#geri-sayim">Geri Sayım</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="glow"></div>
+      <p class="eyebrow">✨ BİR YIL DAHA, YENİ UMUTLAR ✨</p>
+      <h1>Karlar Altında<br><span>Yeni Yıl</span></h1>
+      <p class="intro">Dışarıda kar usulca yağarken, içimizde yepyeni umutlar filizlensin.<br>
+        Mutluluk, sağlık ve sevgi dolu bir yıl seninle olsun.</p>
+      <a class="cta" href="#dilekler">Yeni yıl dileğini keşfet <span>→</span></a>
+      <div class="winter-scene" aria-hidden="true">
+        <div class="moon"></div>
+        <div class="mountain m1"></div><div class="mountain m2"></div>
+        <div class="hill"></div>
+        <div class="tree tree1">♠</div><div class="tree tree2">♠</div><div class="tree tree3">♠</div>
+        <div class="cabin"><div class="roof"></div><div class="window"></div><div class="door"></div></div>
+      </div>
+      <div class="scroll-note">AŞAĞI KAYDIR <span>⌄</span></div>
+    </section>
+
+    <section class="wishes section" id="dilekler">
+      <p class="eyebrow">YENİ YILIN GÜZELLİKLERİ</p>
+      <h2>Yeni yılda ne olsun?</h2>
+      <p class="section-lead">Her kar tanesi küçük bir dilek taşısın.</p>
+      <div class="wish-grid">
+        <article class="wish-card"><div class="emoji">🤍</div><h3>Huzur</h3><p>Kalbinin yorulmadığı, her sabahın umutla başladığı günler.</p></article>
+        <article class="wish-card"><div class="emoji">🎁</div><h3>Sevgi</h3><p>Sevdiklerinle paylaştığın sıcacık anılar ve güzel sürprizler.</p></article>
+        <article class="wish-card"><div class="emoji">⭐</div><h3>Başarı</h3><p>Hayallerine yaklaştığın, emeklerinin karşılığını aldığın bir yıl.</p></article>
+      </div>
+    </section>
+
+    <section class="countdown-section section" id="geri-sayim">
+      <p class="eyebrow">BÜYÜLÜ GECEYE</p>
+      <h2>Yeni yıla geri sayım</h2>
+      <div class="countdown" aria-live="polite">
+        <div><strong id="days">00</strong><span>GÜN</span></div>
+        <div><strong id="hours">00</strong><span>SAAT</span></div>
+        <div><strong id="minutes">00</strong><span>DAKİKA</span></div>
+        <div><strong id="seconds">00</strong><span>SANİYE</span></div>
+      </div>
+      <p class="countdown-note">2027'ye sağlık, mutluluk ve umutla…</p>
+    </section>
+
+    <section class="message section">
+      <div class="message-box">
+        <div class="star">✧</div>
+        <h2>Bir dilek tut…</h2>
+        <p>Yeni yıl, tertemiz bir kar örtüsü gibi önüne bembeyaz bir sayfa açsın. O sayfayı güzelliklerle doldurman dileğiyle.</p>
+        <button id="wishButton">Bana bir dilek gönder ✨</button>
+        <p id="wishResult" class="wish-result" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>❄ Kış Masalı <span>•</span> Mutlu yıllar! <span>❄</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
